@@ -17,5 +17,5 @@
 
 ## Навигация
 
-- [Главная страница](Home)
-- [Окружение разработки](Development-environment)
+- [Главная страница](https://github.com/Isaev-mirea/01-test/wiki/Home)
+- [Окружение разработки](https://github.com/Isaev-mirea/01-test/wiki/Development%E2%80%90environment)
