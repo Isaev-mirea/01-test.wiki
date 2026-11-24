@@ -19,5 +19,5 @@
 
 ## Навигация
 
-- [Начало работы](Getting-started)
-- [Главная страница](Home)
+- [Начало работы](https://github.com/Isaev-mirea/01-test/wiki/Getting%E2%80%90started)
+- [Главная страница](https://github.com/Isaev-mirea/01-test/wiki/Home)
