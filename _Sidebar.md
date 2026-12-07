@@ -1,3 +1,5 @@
 - [Главная](https://github.com/Isaev-mirea/01-test/wiki/Home)
 - [Начало работы](https://github.com/Isaev-mirea/01-test/wiki/Getting%E2%80%90started)
   - [Окружение разработки](https://github.com/Isaev-mirea/01-test/wiki/Development%E2%80%90environment)
+  - [Definition of Done](https://github.com/Isaev-mirea/01-test/wiki/Definition-of-Done)
+  - [Capacity](https://github.com/Isaev-mirea/01-test/wiki/Capacity)
